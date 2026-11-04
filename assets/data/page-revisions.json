@@ -1,178 +1,182 @@
 {
   "index.html": {
-    "digest": "6ce00217138a019c85239074488eeeda2751adb184f041d661139b1137238241",
-    "lastmod": "2026-10-27"
+    "digest": "c3c459956d42611b64b6dd6ac26d7ffff6517fd57bf72f2a517e9e09297dd3ad",
+    "lastmod": "2026-11-04"
   },
   "services.html": {
-    "digest": "d3db23573b2904aa4d1c66ef6ec4e45830321c4ad086d8c31b81cd2d57d94566",
-    "lastmod": "2026-10-27"
+    "digest": "7164f481dec03713994d3edbcd5fadec7445bdc747468865844f6a0718951f72",
+    "lastmod": "2026-11-04"
   },
   "web-development.html": {
-    "digest": "48594880bcb650c05bbcbff076444d758069e7e725cbfb16ba556e603ff9139b",
-    "lastmod": "2026-10-27"
+    "digest": "0135a49516ec3000421c48316355206b0dfcbec45095851933a65fea2e6417e2",
+    "lastmod": "2026-11-04"
   },
   "seo.html": {
-    "digest": "2e3c5fe6384764c1d6fe86badd015c0efaa045320518510ba0c72e3cf391567f",
-    "lastmod": "2026-10-27"
+    "digest": "41ba2db5fbacf495d45fe8e32604f4cb5a6351715ebd127cce28e3d691698fa2",
+    "lastmod": "2026-11-04"
   },
   "web-apps-automation.html": {
-    "digest": "c00e36cd9746a3bd177bb15df8f0d9cc217838cf4b2c003bb057713f19e652b8",
-    "lastmod": "2026-10-27"
+    "digest": "eb340d263698b6d79a31a3c2d1572d13341ec7f4f68f52e1dcb68a676ccc54a3",
+    "lastmod": "2026-11-04"
   },
   "website-care.html": {
-    "digest": "a57f3534fccec7fea6ee62ff5b729021b9e8a6e27da9791cb0802adbad521e3d",
-    "lastmod": "2026-10-27"
+    "digest": "37cb7ae63bb06c65c586d0e16193d6fa7f7e7b715bd815a2d5c0140fe5cc22de",
+    "lastmod": "2026-11-04"
   },
   "work/index.html": {
-    "digest": "2f01cae1d19442309a8b5331ec6f55c76089973e53ef343aac64c89de3831a18",
-    "lastmod": "2026-10-27"
+    "digest": "1fd9e3e18d7d6d8b3cecd6bc455248fe158acaa2436d5fa2a2a6aee97bddf9e9",
+    "lastmod": "2026-11-04"
   },
   "work/novara.html": {
-    "digest": "4b9c95e463213cc27aace7135ee102f82ec5ad5d13f9309ffd9da7a0f1429edf",
-    "lastmod": "2026-10-27"
+    "digest": "74cba09b11185a8d4f321e803753886cc6bfd135f1db0e724aa5fe15ae9aeb15",
+    "lastmod": "2026-11-04"
   },
   "work/cdm.html": {
-    "digest": "a97f320b2647a6227798fd11dbc02af301b2e885d38ba9f719b9f5dc99f87cb3",
-    "lastmod": "2026-10-27"
+    "digest": "3cb1360a09dd91df7b3849de72dcd88fa064b774c91cd848fe235767fc4c558c",
+    "lastmod": "2026-11-04"
   },
   "work/clearpath.html": {
-    "digest": "ea8ca345375033ba55dc22a7725c2f67ffd09a19408e17ea1d40b7a81acb12a7",
-    "lastmod": "2026-10-27"
+    "digest": "a1b9d056c2dfb0cbc0b132440084eabc750a02ff41c3d35b63f3895e971edc91",
+    "lastmod": "2026-11-04"
   },
   "work/knight.html": {
-    "digest": "6341b7d97b8c7d1eb953e8b98db9d9c02201ce0461689410a6514e4ce284ff5c",
-    "lastmod": "2026-10-27"
+    "digest": "509708389e5be9c498747790e277107823fe31b3985d8e874023713882f6fe51",
+    "lastmod": "2026-11-04"
   },
   "about.html": {
-    "digest": "1f29191a27b88ccbf8d545e6fd98981f331dc3116ccb15e410f44bdd9f357acf",
-    "lastmod": "2026-10-27"
+    "digest": "5a3538839ce87fdb2801d82173623f10b53691dfb3658323d7a77d3cfefed3e2",
+    "lastmod": "2026-11-04"
   },
   "insights/index.html": {
-    "digest": "74cb49e23e4d864293f1198b8020d4b84477dbd64d7cf606a63990ab18e994f5",
-    "lastmod": "2026-10-27"
+    "digest": "cb57694a1103634a2cf014748ca964a52f16cc91a3e79942b844a2b18ae13580",
+    "lastmod": "2026-11-04"
   },
   "insights/seo-first-website-structure.html": {
-    "digest": "23ec0f6fd1395190a3348eda4dec37eb1c4d5f7703c9bd7a7b6a8ab550644033",
-    "lastmod": "2026-10-27"
+    "digest": "40841803703714408811801cfabcdc96be0322a23df8bb70f118246c55b6f91a",
+    "lastmod": "2026-11-04"
   },
   "insights/web-design-epping-complete-guide-2026.html": {
-    "digest": "ec84b3e07e151bbdd9c53a5393f2204809671786dad1d24e24842c365a24eda6",
-    "lastmod": "2026-10-27"
+    "digest": "4f13ae5681e9061588fea7cdb8bb3002fc8608e152740edcc1fc67e87fbf33af",
+    "lastmod": "2026-11-04"
   },
   "insights/when-you-need-more-than-a-website.html": {
-    "digest": "624ea249d95858795bb89be7df6d68e41119a2a943f7c6ff3cff5ab6ab6e0414",
-    "lastmod": "2026-10-27"
+    "digest": "00804198870e03f8f321eef6ce02e4e30046c92f75d59ab75da460a537a609a1",
+    "lastmod": "2026-11-04"
   },
   "insights/bespoke-vs-template-websites.html": {
-    "digest": "e2fea62724962271557b6540f556d3aabc8f1254f9b3109bc304b49640d61fab",
-    "lastmod": "2026-10-27"
+    "digest": "ce26f5404166527cdb7005cde4142b0429c09af629d6dbbd637424aad99ccd59",
+    "lastmod": "2026-11-04"
   },
   "insights/choosing-the-right-web-developer.html": {
-    "digest": "d7360e5abcb8722fa1a2de8820fcd533ab8c37119b2be05f5f37175d6c346775",
-    "lastmod": "2026-10-27"
+    "digest": "a336d6c0876d023a797c93534b3416970edd85054ae15779cb4095ed40bc1d8a",
+    "lastmod": "2026-11-04"
   },
   "insights/core-web-vitals-without-sacrificing-design.html": {
-    "digest": "8557c45b01146aa8a147d115c9e665a46ef2e758020c33fe659c32749e3fad62",
-    "lastmod": "2026-10-27"
+    "digest": "124822bb34f69cb7d157717f6b4a32071f94069239ecf64ba2b8f2b04843b2c9",
+    "lastmod": "2026-11-04"
   },
   "insights/hand-coded-vs-wordpress-seo.html": {
-    "digest": "ab5739e1ff4788d86efd188caaafb4083d613f7d9a6fcddbe688fc30aa3976aa",
-    "lastmod": "2026-10-27"
+    "digest": "93f83848bd7e3287177c16aee4b422b4de46796d6a30fec4c9473600f8a7281b",
+    "lastmod": "2026-11-04"
   },
   "insights/homepage-sections-that-convert.html": {
-    "digest": "e1b84e4f035c657b2231ff0668c6338b8c01cfc77bdea125d85db4f8ce3fbe56",
-    "lastmod": "2026-10-27"
+    "digest": "2c22adc16e0bba612f407a5b2fe0045c03c33966fcce3e7402ab98ec2871f6f8",
+    "lastmod": "2026-11-04"
   },
   "insights/how-long-does-a-website-take-to-build.html": {
-    "digest": "603cb1c6584f7fdbe682a363c72999a0d32e9d35dfd56f03bf8e2b9d39a34749",
-    "lastmod": "2026-10-27"
+    "digest": "8550db5882d0182d6cfe5b45680d87c8decc6dc8bbc829c43bead809d046a1ca",
+    "lastmod": "2026-11-04"
   },
   "insights/how-much-should-a-website-cost-uk.html": {
-    "digest": "263f31a64b7dda05741a9d1061a31ed0afb0b38b0c340f1312cc10efab03fcb3",
-    "lastmod": "2026-10-27"
+    "digest": "a506893a6b97d89b80aa8d47f5a7769223b6bfbe6c6c088ee159d0ebfa0bc086",
+    "lastmod": "2026-11-04"
   },
   "insights/seo-isnt-dead-its-changing.html": {
-    "digest": "34f93477690c82d2a9c317cb579ad32aba968be8fe8d7fa0cfd98ab12c6107f4",
-    "lastmod": "2026-10-27"
+    "digest": "bdbcfe1db05ae3a75c275ea7046fd497aecedb9ba4353c5680466ca187f26214",
+    "lastmod": "2026-11-04"
   },
   "insights/web-design-essex-what-to-look-for.html": {
-    "digest": "27b4ceb3c1c790fa39882c453fdaa17ac5acb5f60040c6a213bd67f05770d12e",
-    "lastmod": "2026-10-27"
+    "digest": "09ecef2e3813750d13ec0d470ddd885cb3a4b06f34cb33534897e8e513f01231",
+    "lastmod": "2026-11-04"
   },
   "insights/what-happens-after-your-website-launches.html": {
-    "digest": "abb72581dd3bf9c01327ae4c46acaf3cc6c24cf96b10346e5a3bbb33698c25a5",
-    "lastmod": "2026-10-27"
+    "digest": "540453853e377abf5ea3b86754516ba99eefb2909fbe92efb4cf8b2277f85825",
+    "lastmod": "2026-11-04"
   },
   "insights/why-custom-websites-win-long-term.html": {
-    "digest": "9fad6155b4230ff4614e0a8d6af55ee267617d095927a1c2e6831663922ddb3c",
-    "lastmod": "2026-10-27"
+    "digest": "955c3a0ed22dd8e80dcadd86fd41f8990df44e621f953ef63c9211d498bc2fdb",
+    "lastmod": "2026-11-04"
   },
   "insights/why-pretty-websites-dont-rank.html": {
-    "digest": "51f585230ad54697e197bf43e6036e136b7f67c38d8915351b0e0a4e4f3bfc12",
-    "lastmod": "2026-10-27"
+    "digest": "85324d9df482ba4e41876e54462e877d816fb7284af154eca33e4105a6f997ae",
+    "lastmod": "2026-11-04"
   },
   "free-homepage-design.html": {
-    "digest": "63da7c10a07bf8d98acea2c18d491e3d7e361118ed553fa33c0d4032aafc3016",
-    "lastmod": "2026-10-27"
+    "digest": "2e711d524db9b978621cedcb08fd9677e8847b125196c0af073a7f8db9c45e44",
+    "lastmod": "2026-11-04"
   },
   "contact.html": {
-    "digest": "89a545470d328d6b52da4435ac0ec1dede746ee1a99114e3cf31c8c3d9dac4a8",
-    "lastmod": "2026-10-27"
+    "digest": "c5c6172a776830d1f018db995fc56ae085de6d6202be578778dc9e80e6930012",
+    "lastmod": "2026-11-04"
   },
   "web-design-epping.html": {
-    "digest": "a3b15cf28d5c18406dc9d9594600b092e6451ef701aa14b432f9f19e93aa9710",
-    "lastmod": "2026-10-27"
+    "digest": "dd0dca96fec1c37690bc386aae1e95a5524cdd714b5227ecd46e9f61cc3b9286",
+    "lastmod": "2026-11-04"
   },
   "web-design-essex.html": {
-    "digest": "7d9a6dfa8cb8f449d5da6b43516076f25225d134a2fac81ed9bd788b3fe832e7",
-    "lastmod": "2026-10-27"
+    "digest": "3e20a285a71d59ce4c7538fb1286678dcbeea7d717cd3b2dd23a89c9be155cbc",
+    "lastmod": "2026-11-04"
   },
   "web-design-london.html": {
-    "digest": "1e60019949bcd20bf5793491fa218f814bb4efe1f4834626624d1c9d11b8af0f",
-    "lastmod": "2026-10-27"
+    "digest": "0842c5cf59f1a6ede1568669bd6bc8409e64962e2509119cb7b661760fdf747b",
+    "lastmod": "2026-11-04"
   },
   "web-design-hertfordshire.html": {
-    "digest": "459b809f5e3d69facc38489bd73a8d4bc5a3676a30d7b8cb11b6199561d3f077",
-    "lastmod": "2026-10-27"
+    "digest": "9c1ca0bfd0346b208ccd1cad3cb98ca6fd7ad34d4a65136f7393a95baf398637",
+    "lastmod": "2026-11-04"
   },
   "web-design-kent.html": {
-    "digest": "716cbb9b473a3ea6b68f95e82f69ea99ac68f880c8f9ae259abb565a510c53b8",
-    "lastmod": "2026-10-27"
+    "digest": "2fcf1cdf3dae2a224ba9b0c14f2184653297227ce897e30a97d80a4a38170a35",
+    "lastmod": "2026-11-04"
   },
   "fyndii.html": {
-    "digest": "86c086eb7c4d8ddd0fbc52b779306130211daba3f2c2b25a82547d982af9f0c2",
-    "lastmod": "2026-10-27"
+    "digest": "10441d4a45b57516f4303ebeba1da00657c8344059401819e69a3753f145d676",
+    "lastmod": "2026-11-04"
   },
   "send-perfect.html": {
-    "digest": "7d69cb853e74e4dd7cee3d198e038fd7ea0ac11b90b95776c766488b661d9430",
-    "lastmod": "2026-10-27"
+    "digest": "bcb13f596db07d5e5e5e1b168a50bbf6ae5e6ce361576c6774ec5f4e4c7b3dad",
+    "lastmod": "2026-11-04"
   },
   "ui-ux-design.html": {
-    "digest": "edd6621d0959de7ea7bd6032ecbf9444f1155898c64df42bbaf9d162874132e6",
-    "lastmod": "2026-10-27"
+    "digest": "17af5b34b685915291a15eb9b2431adb7e8e1119c6853fa566853057988a011f",
+    "lastmod": "2026-11-04"
   },
   "monthly-web-development.html": {
-    "digest": "ff7dedc21e21846da5501846c7fe30a2a9dcf7c1e46c1a2266a571c3f9f8e2dc",
-    "lastmod": "2026-10-27"
+    "digest": "9ecf991cf8475ebf3e394529dfd83f45d127dadf1c9f7de2113141c48831cc6a",
+    "lastmod": "2026-11-04"
   },
   "vehicle-wrap-designs.html": {
-    "digest": "53a077b7c3d677638f45eb694dae4fe4a45532b6b479baa5ca4998ecdd5bb079",
-    "lastmod": "2026-10-27"
+    "digest": "92597f52e656a49ad6c80ef72ca5e2feb262deb1d86b267e7c07840c9b0e8b10",
+    "lastmod": "2026-11-04"
   },
   "work/bark-lane-daycare.html": {
-    "digest": "cfd74b81f470229afb3bae2ff9c2fb3b8dc81fa048187b95033ed0a2d85399f7",
-    "lastmod": "2026-10-27"
+    "digest": "6834c0e6b3cfba08dd1f9eca9da68dfac6085fcb8bacfe62c664c67fad1b2a53",
+    "lastmod": "2026-11-04"
   },
   "work/f7-coaching.html": {
-    "digest": "ea59b68bcb9d4e1d56641b733f8d45420ddaecdeeab33e081fecd1814edee3f7",
-    "lastmod": "2026-10-27"
+    "digest": "e65ead9f1b8e5c4222102d51c551bef9f9668c294f4fda38c822f416ce9a206c",
+    "lastmod": "2026-11-04"
   },
   "work/corrigan-and-chapman.html": {
-    "digest": "562b96b6ec5bab7cdfdf565839d3d8f900b0880c344de2dccc07b462c9b9ac0a",
-    "lastmod": "2026-10-27"
+    "digest": "27627c5e7f3d07614fcb184e131fcebf82bd7c0f13d306875efafa4dc543fce7",
+    "lastmod": "2026-11-04"
   },
   "sitemap.html": {
-    "digest": "6c25b97e24165a211df9ffe564e9e7c5281479d169e2a7d0e46afa3c0eacd843",
-    "lastmod": "2026-10-27"
+    "digest": "f3a7445a3eb90070e9741db2be6aa6639457e9b1281ccf27df59c959a51f4343",
+    "lastmod": "2026-11-04"
+  },
+  "privacy-policy.html": {
+    "digest": "422c817cbb1096781c176e32000f5ebf22b463deb05e94b4fbf8f2c982b03669",
+    "lastmod": "2026-11-04"
   }
 }

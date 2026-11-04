@@ -3,6 +3,8 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const out=path.join(root,'dist');
+const privacyApproval=JSON.parse(fs.readFileSync(path.join(root,'assets/data/privacy-approval.json'),'utf8'));
+if(!privacyApproval.approved)throw Error('Privacy notice is an unapproved review draft. Resolve business facts and obtain legal wording/deployment approval before packaging.');
 const report=JSON.parse(fs.readFileSync(path.join(root,'review/seo-audit.json'),'utf8'));
 if(report.errors.length)throw Error('Run a passing SEO audit before packaging.');
 if(fs.existsSync(out)){
