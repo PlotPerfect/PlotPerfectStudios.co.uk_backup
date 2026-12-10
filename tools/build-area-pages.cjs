@@ -1,5 +1,5 @@
 /* Distinct, service-led location pages. No invented offices or local results. */
-module.exports = ({page,pageHero,button,icon,arrow,serviceCards,projectCard,projects,cta}) => {
+module.exports = ({page,pageHero,button,icon,arrow,serviceCards,projectCard,projects,cta,escape}) => {
   const areas = [
     {
       slug: 'epping',
@@ -8,19 +8,27 @@ module.exports = ({page,pageHero,button,icon,arrow,serviceCards,projectCard,proj
       code: 'CM16',
       eyebrow: 'Independent studio based in Epping',
       title: 'Web Design in Epping, Essex | Plot Perfect Studios',
-      description: 'Bespoke web design for small businesses in Epping and the surrounding area. See a local client project and start with a free homepage concept.',
+      description: 'Bespoke web design in Epping. See what we built for Bark Lane, what goes into your website quote and how to get a free homepage concept.',
       headline: 'Web design in Epping.<br><span class="orange">Made for local businesses.</span>',
       intro: 'We design and build bespoke websites for businesses in Epping and the surrounding area. From our Epping studio, we help you explain what you do, show where you work and give customers a clear way to enquire.',
       angle: 'Give local customers<br>the information they need.',
       context: 'Before making an enquiry, a customer wants to know whether you offer the right service, cover their location and can show relevant work. We make those answers easy to find from the first visit.',
       detail: 'We work with businesses in Epping and nearby areas such as Theydon Bois, Loughton and Harlow. A trades business that travels needs clear coverage and a quick way to request a quote. An appointment-led business may need practical visit details and an enquiry or booking route. We agree those priorities before designing the site.',
       towns: ['Epping', 'Theydon Bois', 'Loughton', 'Harlow'],
-      localProof: {
-        name: 'Bark Lane Daycare in Epping',
-        copy: 'Bark Lane Daycare needed to explain its enrichment-led care and how its school bus collection works. The website gives collection, pricing and local coverage their own pages, then takes owners to a meet &amp; greet enquiry where they can tell the team about their dog.',
-        caseUrl: '/work/bark-lane-daycare.html',
-        caseLabel: 'Read the Bark Lane Daycare case study'
-      },
+      projectProof: [
+        {
+          slug: 'bark-lane-daycare',
+          brief: 'Explain what a day at Bark Lane looks like and help owners find out if school bus collection fits their routine.',
+          build: 'A responsive daycare site with an interactive preview of the day, dedicated pages for collection, coverage and pricing, and a meet & greet enquiry form.',
+          journey: 'Owners check the collection areas and prices, then use the form to tell the team about their dog and request a first visit.'
+        },
+        {
+          slug: 'bark-lane-grooming',
+          brief: 'Give the Loughton salon its own website and help owners choose a groom for their dog’s coat.',
+          build: 'A standalone, responsive salon site with a coat-specific groom menu, links for each listed service on Square and navigation between the two Bark Lane sites.',
+          journey: 'Owners compare services on the site, then continue to Square for current prices, available appointments and booking.'
+        }
+      ],
       cases: [
         ['Website for a trades or property business', 'Show which jobs you take on, where you work and how to ask for a quote. Use previous projects to help customers decide whether you are a good fit.'],
         ['Website for an appointment-led business', 'Make it easy to check what’s available, find the right location and understand how to book or enquire from a phone.'],
@@ -31,7 +39,7 @@ module.exports = ({page,pageHero,button,icon,arrow,serviceCards,projectCard,proj
       guideName: 'Our Epping web design guide',
       faq: [
         ['Are you based in Epping?', 'Yes. Plot Perfect Studios is based in Epping, Essex. We work with businesses in Epping and surrounding areas and also take on projects elsewhere.'],
-        ['How much does web design in Epping cost?', 'We quote once we know the pages, content and features you need. A simple service website and a redesign with several service areas or a booking journey have different scopes.'],
+        ['How much does web design in Epping cost?', 'We quote after reviewing your pages, content, features and any migration work. The quote sets out the agreed work, and you can request a free homepage concept before commissioning the full website.'],
         ['Can I see a homepage concept before commissioning the site?', 'Yes. Tell us what your business does, share your existing site if you have one, and describe what you want the new site to achieve. We offer a free, no-obligation homepage concept before a full build is agreed.'],
         ['Can you redesign my existing site and keep my domain?', 'Yes. We can work with the existing domain and review useful pages before agreeing the new structure. If a URL needs to change, we plan a relevant redirect and check it after launch.'],
         ['Can you help people find my business locally?', 'We can build technical SEO and relevant service-area content into your website and discuss Google Business Profile support where it fits the brief. Google decides which pages appear for each search.']
@@ -45,18 +53,58 @@ module.exports = ({page,pageHero,button,icon,arrow,serviceCards,projectCard,proj
   const faqBlock = items => `<div class="faq">${items.map(([q,a])=>`<details class="faq-item"><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
   const areaLinks = current => `<nav class="area-links" aria-label="Web design service areas">${areas.filter(a=>a.slug!==current).map(a=>`<a href="/web-design-${a.slug}.html">Web design ${a.name} <span aria-hidden="true">↗</span></a>`).join('')}</nav>`;
   const areaGraphic = a => `<div class="area-graphic"><div class="area-graphic-top"><span>LOCAL KNOWLEDGE / WIDER REACH</span><span>↗</span></div><div class="area-radar" aria-hidden="true"><i></i><i></i><i></i><div class="area-pin">${icon('spark')}<strong>${a.code}</strong><span>DESIGNED AROUND YOU</span></div></div><div class="area-town-list">${a.towns.map(t=>`<span>${t}</span>`).join('')}</div><div class="area-graphic-bottom">EPPING STUDIO <span>UK & WORLDWIDE</span></div></div>`;
+  const projectProofCard = ({slug,brief,build,journey}) => {
+    const project = projects.find(candidate => candidate.slug === slug);
+    return `<article class="epping-project">
+      <img src="/assets/images/projects/${slug}-card.webp" alt="${escape(project.desktopAlt)}" width="640" height="400" loading="lazy" decoding="async">
+      <div class="epping-project-copy">
+        <span class="eyebrow">${escape(project.sector)} · ${escape(project.location)}</span>
+        <h3>${escape(project.name)}</h3>
+        <dl>
+          <div><dt>The brief</dt><dd>${escape(brief)}</dd></div>
+          <div><dt>What we built</dt><dd>${escape(build)}</dd></div>
+          <div><dt>How customers use it</dt><dd>${escape(journey)}</dd></div>
+        </dl>
+        <div class="epping-project-links">
+          <a class="text-link" href="/work/${slug}.html">${escape(project.name)} case study ${arrow}</a>
+          <a class="text-link" href="${project.url}" aria-label="Visit the ${escape(project.name)} website">Visit live site ${arrow}</a>
+        </div>
+      </div>
+    </article>`;
+  };
+  const eppingQuote = `<section class="section" id="epping-website-quote"><div class="wrap studio-split">
+    <div>
+      <h2>What goes into a website quote?</h2>
+      <p class="lead">Your quote sets out the pages, design and development work, and the features we’ll build and test before launch. We agree who supplies the content and discuss any hosting, website care or third-party costs separately.</p>
+      <p>See <a class="orange" href="/web-development.html">what’s included in a bespoke website build</a>, from the first design to launch and handover.</p>
+      <div class="actions">${button('Discuss your website', '/contact.html')}</div>
+    </div>
+    <div class="local-brief">
+      <h3>What affects the cost</h3>
+      <ul class="scope-list">
+        <li>How many pages and layouts your services need</li>
+        <li>How much copy and photography is ready to use</li>
+        <li>Enquiry forms, booking tools and other integrations</li>
+        <li>Content and redirects to plan for an existing site</li>
+      </ul>
+      <a class="text-link" href="/insights/how-much-should-a-website-cost-uk.html">Read the UK website cost guide ${arrow}</a>
+    </div>
+  </div></section>`;
   for(const a of areas){
     const file=`web-design-${a.slug}.html`;
-    const localHero=`<section class="location-hero"><div class="wrap location-hero-grid"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services.html">Services</a><span>/</span><span>${a.name}</span></nav><span class="eyebrow">${a.eyebrow}</span><h1>${a.headline}</h1><p>${a.intro}</p><div class="actions">${button('Get a free homepage concept')}${a.localProof ? button('See a local website project', '#epping-case-study', false) : button('Explore our work', '/work/', false)}</div><div class="location-proof"><span>Hand-coded</span><span>SEO foundations</span><span>Direct studio contact</span></div></div>${areaGraphic(a)}</div></section>`;
+    const localHero=`<section class="location-hero${a.projectProof ? ' location-hero--epping' : ''}"><div class="wrap location-hero-grid"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services.html">Services</a><span>/</span><span>${a.name}</span></nav><span class="eyebrow">${a.eyebrow}</span><h1>${a.headline}</h1><p>${a.intro}</p><div class="actions">${button('Get a free homepage concept')}${a.projectProof ? button('See the Bark Lane websites', '#epping-case-study', false) : button('Explore our work', '/work/', false)}</div><div class="location-proof"><span>Hand-coded</span><span>SEO foundations</span><span>Direct studio contact</span></div></div>${areaGraphic(a)}</div></section>`;
     const localProjectSlugs = {
-      epping: ['bark-lane-daycare', 'clearpath', 'novara'],
+      epping: ['clearpath', 'novara'],
       essex: ['bark-lane-grooming', 'bark-lane-daycare', 'novara']
     };
     const localProjects = localProjectSlugs[a.slug]?.map(slug => projects.find(project => project.slug === slug));
     const featuredProjects = localProjects || projects.slice(0, 3);
-    const proof = a.localProof;
-    const proofSection = proof ? `<section class="section" id="epping-case-study"><div class="wrap studio-split"><div><span class="eyebrow">Local client project</span><h2>${proof.name}</h2><p class="lead">${proof.copy}</p><a class="text-link" href="${proof.caseUrl}">${proof.caseLabel} ${arrow}</a></div><div class="local-brief"><h3>Planning a new build or redesign?</h3><p>See how we scope and quote for a bespoke website, plan redirects and make enquiries or bookings easier.</p><a class="text-link" href="/web-development.html">Explore bespoke web development ${arrow}</a></div></div></section>` : '';
-    const content=localHero+proofSection+`<section class="section"><div class="wrap studio-split"><div><span class="eyebrow">Website design / ${a.name}</span><h2>${a.angle}</h2><p class="lead">${a.context}</p><p class="location-detail">${a.detail}</p></div><div class="local-brief"><span class="eyebrow">Start with the right questions</span><h3>What does the website<br>need to make possible?</h3><ul class="scope-list"><li>Which services and customers matter most?</li><li>Where does the business genuinely operate?</li><li>What does a visitor need before enquiring?</li><li>Which content and URLs already have value?</li></ul><a class="text-link" href="/contact.html">Talk through your brief ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Different briefs. Considered solutions.</span><h2>Built for how your business works.</h2></div></div><div class="local-scenario-grid">${a.cases.map(([h,p],i)=>`<article class="local-scenario"><span>0${i+1}</span><h3>${h}</h3><p>${p}</p></article>`).join('')}</div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Connected digital services</span><h2>More than a first impression.</h2></div></div>${serviceCards}</div></section><section class="section"><div class="wrap performance"><div class="local-search-card"><span class="eyebrow">Search, with purpose</span><div class="local-search-query">Web design ${a.name} <span aria-hidden="true">↗</span></div><div class="local-search-stack"><div>${icon('website')}<span>Clear service information</span></div><div>${icon('growth')}<span>Useful local context</span></div><div>${icon('care')}<span>A direct route to enquiry</span></div></div><p>Structure, content and the customer journey, considered together.</p></div><div><span class="eyebrow">SEO foundations / ${a.name}</span><h2>Help the right customers<br>understand the offer.</h2><p>${a.seo}</p><p>We consider crawlability, page performance and accessible navigation from the start. Technical setup supports useful content; it does not replace it or guarantee a position in search.</p><a class="text-link" href="/seo.html">Explore technical & local SEO ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Selected work from our wider portfolio</span><h2>See the thinking in practice.</h2></div><a class="text-link" href="/work/">All work ${arrow}</a></div><div class="project-grid">${featuredProjects.map(projectCard).join('')}</div></div></section><section class="section"><div class="wrap"><span class="eyebrow">Good questions / clear answers</span><h2>Planning a website in ${a.name}?</h2>${faqBlock(a.faq)}<div class="local-guide-link"><span>Useful reading</span><a href="${a.guide}">${a.guideName} ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Local roots. Wider reach.</span><h2>Our studio. Your service area.</h2></div><p>Based in Epping, Essex. Working across the UK and worldwide.</p></div>${areaLinks(a.slug)}</div></section>`+cta;
+    const proofSection = a.projectProof ? `<section class="section epping-projects" id="epping-case-study"><div class="wrap">
+      <h2>What we built for Bark Lane</h2>
+      <p class="lead">Two local pet care businesses under one brand. For the Epping daycare, the next step is an enquiry. For the Loughton salon, it’s choosing a groom and booking on Square.</p>
+      <div class="epping-project-grid">${a.projectProof.map(projectProofCard).join('')}</div>
+    </div></section>${eppingQuote}` : '';
+    const content=localHero+proofSection+`<section class="section"><div class="wrap studio-split"><div><span class="eyebrow">Website design / ${a.name}</span><h2>${a.angle}</h2><p class="lead">${a.context}</p><p class="location-detail">${a.detail}</p></div><div class="local-brief"><span class="eyebrow">Start with the right questions</span><h3>What does the website<br>need to make possible?</h3><ul class="scope-list"><li>Which services and customers matter most?</li><li>Where does the business genuinely operate?</li><li>What does a visitor need before enquiring?</li><li>Which content and URLs already have value?</li></ul><a class="text-link" href="/contact.html">Talk through your brief ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Different briefs. Considered solutions.</span><h2>Built for how your business works.</h2></div></div><div class="local-scenario-grid">${a.cases.map(([h,p],i)=>`<article class="local-scenario"><span>0${i+1}</span><h3>${h}</h3><p>${p}</p></article>`).join('')}</div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Connected digital services</span><h2>More than a first impression.</h2></div></div>${serviceCards}</div></section><section class="section"><div class="wrap performance"><div class="local-search-card"><span class="eyebrow">Search, with purpose</span><div class="local-search-query">Web design ${a.name} <span aria-hidden="true">↗</span></div><div class="local-search-stack"><div>${icon('website')}<span>Clear service information</span></div><div>${icon('growth')}<span>Useful local context</span></div><div>${icon('care')}<span>A direct route to enquiry</span></div></div><p>Structure, content and the customer journey, considered together.</p></div><div><span class="eyebrow">SEO foundations / ${a.name}</span><h2>Help the right customers<br>understand the offer.</h2><p>${a.seo}</p><p>We consider crawlability, page performance and accessible navigation from the start. Technical setup supports useful content; it does not replace it or guarantee a position in search.</p><a class="text-link" href="/seo.html">Explore technical & local SEO ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Selected work from our wider portfolio</span><h2>See the thinking in practice.</h2></div><a class="text-link" href="/work/">All work ${arrow}</a></div><div class="project-grid${a.projectProof ? ' epping-work-grid' : ''}">${featuredProjects.map(projectCard).join('')}</div></div></section><section class="section"><div class="wrap"><span class="eyebrow">Good questions / clear answers</span><h2>Planning a website in ${a.name}?</h2>${faqBlock(a.faq)}<div class="local-guide-link"><span>Useful reading</span><a href="${a.guide}">${a.guideName} ${arrow}</a></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Local roots. Wider reach.</span><h2>Our studio. Your service area.</h2></div><p>Based in Epping, Essex. Working across the UK and worldwide.</p></div>${areaLinks(a.slug)}</div></section>`+cta;
     page(file,a.title || `Web Design ${a.name} | Plot Perfect Studios`,a.description || `Bespoke web design for ${a.name} businesses, with SEO foundations and ongoing support. From our Epping, Essex studio. Start with a free homepage concept.`,content,'Services',{service:`Bespoke website design for ${a.name}`,serviceArea:a.region,faq:a.faq,breadcrumbs:[{'@type':'ListItem',position:2,name:'Services',item:'https://www.plotperfectstudios.co.uk/services.html'},{'@type':'ListItem',position:3,name:`Web design ${a.name}`,item:`https://www.plotperfectstudios.co.uk/${file}`} ]});
   }
   page('fyndii.html','Fyndii | Local Professional Connections | Plot Perfect Studios','Discover Fyndii: a platform connecting customer requirements with professionals by service and working area. Explore how local matching works.',pageHero('Fyndii','The right expertise.<br><span class="orange">Closer to the right people.</span>','Fyndii connects customers with professionals whose services and chosen working areas match their requirements. A clearer starting point for work, home and business projects.')+`<section class="section"><div class="wrap studio-split"><div><span class="eyebrow">Local connections / digital thinking</span><h2>Start with a need.<br>Find a relevant conversation.</h2><p class="lead">Customers describe the service and location they need. Professionals define what they offer and where they choose to work. Fyndii brings those signals together so relevant professionals can decide whether to respond.</p><a class="button primary" href="https://fyndii.com/" target="_blank" rel="noopener noreferrer">Explore Fyndii <span aria-hidden="true">↗</span></a></div><div class="ecosystem-flow"><div><span>01 / REQUIREMENT</span><h3>What do you need?</h3><p>A clear brief, a service and a location.</p></div><div><span>02 / RELEVANCE</span><h3>Match the working area.</h3><p>Services and professional coverage align.</p></div><div><span>03 / CONNECTION</span><h3>Compare and connect.</h3><p>Explore profiles, responses and quotes.</p></div></div></div></section><section class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Two sides. A useful connection.</span><h2>Built around where work happens.</h2></div></div><div class="local-scenario-grid"><article class="local-scenario">${icon('spark')}<h3>For customers</h3><p>Post a requirement, add the location and explore relevant responses. Customers can use Fyndii without a platform fee.</p></article><article class="local-scenario">${icon('growth')}<h3>For professionals</h3><p>Set your services and working radius, then choose the opportunities you want to respond to. See the current platform for account options.</p></article><article class="local-scenario">${icon('systems')}<h3>For varied requirements</h3><p>Explore trades, business, creative and specialist services through one platform, while deciding which provider is right for your project.</p></article></div><p class="work-scope-note">Fyndii connects customers and professionals; it does not vet or endorse individual providers. Carry out your own checks before hiring. Features and account options are described on the live platform.</p></div></section>`+cta,'');

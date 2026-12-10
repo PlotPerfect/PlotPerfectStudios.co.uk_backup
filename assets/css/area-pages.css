@@ -4,3 +4,99 @@
 .development-deliverables .principle {
   display: block;
 }
+
+.epping-projects .lead {
+  max-width: 670px;
+  margin: 15px 0 28px;
+}
+
+.epping-project-grid,
+.epping-work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.epping-project {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #111617;
+}
+
+.epping-project > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  background: #24201c;
+}
+
+.epping-project-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(20px, 3vw, 34px);
+}
+
+.epping-project-copy .eyebrow {
+  margin-bottom: 9px;
+}
+
+.epping-project-copy h3 {
+  font-size: clamp(23px, 3vw, 30px);
+}
+
+.epping-project-copy dl {
+  margin: 16px 0 20px;
+}
+
+.epping-project-copy dl > div {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.epping-project-copy dt {
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.epping-project-copy dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.epping-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: auto;
+}
+
+.epping-project-links a {
+  min-height: 44px;
+  font-size: 12px;
+}
+
+#epping-case-study,
+#epping-website-quote {
+  scroll-margin-top: 85px;
+}
+
+@media (max-width: 800px) {
+  .location-hero--epping .area-graphic {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .epping-project-grid,
+  .epping-work-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

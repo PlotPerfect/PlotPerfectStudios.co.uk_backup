@@ -129,7 +129,7 @@ require('./build-enquiries.cjs')({ page, button, arrow, escape });
 // Privacy notice is a review draft until the business facts and legal wording are approved.
 const privacyApproval=JSON.parse(read('assets/data/privacy-approval.json'));
 page('privacy-policy.html','Privacy & Cookies | Plot Perfect Studios','How Plot Perfect Studios Ltd handles website enquiries, Meta lead forms and personal information. Read the privacy notice and your information rights.',pageHero('Your information','Privacy &amp;<br><span class="orange">cookies.</span>','Website enquiries, homepage concepts and your information rights.')+'<article class="privacy-shell">'+read('assets/data/privacy-content.txt')+'</article>','',{noindex:!privacyApproval.approved,scripts:'<link rel="stylesheet" href="/assets/css/privacy.css">'});
-const areaFiles=require('./build-area-pages.cjs')({page,pageHero,button,icon,arrow,serviceCards,projectCard,projects,cta});
+const areaFiles=require('./build-area-pages.cjs')({page,pageHero,button,icon,arrow,serviceCards,projectCard,projects,cta,escape});
 const supportingFiles=require('./build-supporting-pages.cjs')({root,page,pageHero,button,icon,arrow,cta});
 // Retained specialist URLs are migrated by the supporting-page builder below.
 const retained=[];

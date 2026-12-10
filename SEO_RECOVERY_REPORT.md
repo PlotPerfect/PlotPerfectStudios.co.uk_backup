@@ -1,5 +1,16 @@
 # Plot Perfect Studios SEO recovery, implementation and testing
 
+## Epping web design and Bark Lane project evidence for review
+
+The Epping service page update is staged for review against the live release at [`c71882f`](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/c71882f1de2ed9c335c22bc2ef31f7ab59209085). It follows the competitor review of local project evidence and quoting clarity.
+
+- The first section below the hero shows both Bark Lane websites with genuine screenshots, a short brief, the work Plot Perfect Studios delivered and the customer’s next step. The Epping daycare journey leads from collection and pricing information to a meet & greet request. The Loughton grooming journey leads from coat-specific services to the salon’s Square booking pages. Each project links to its full studio case study and live website. The public customer journeys were checked without making an enquiry or booking. [Daycare enquiry](https://barklanedaycare.co.uk/contact.html) · [Grooming menu](https://barklanegroomers.co.uk/booking.html)
+- The quote section explains the agreed deliverables and cost factors, including pages, content, integrations and redirects. It points to the development service, website cost guide and contact form. The free homepage concept remains the primary action in the hero. The service page uses quote-by-scope wording because a published starting price has not been verified.
+- The Epping URL, title, canonical and 46-entry sitemap are preserved. The meta description now mentions Bark Lane and the quote section, and the visible pricing answer matches its structured data. The two new previews reuse existing WebP screenshots and load on demand. On mobile the Bark Lane section follows the main enquiry actions directly.
+- The candidate passed 12 browser checks in Chromium and Firefox from 320 to 1440 pixels, including the case-study destinations and the enquiry draft addressed to the studio. The two project screenshots total 47 KB. The 52 packaged HTTP checks passed, and audits of both source and packaged pages found no SEO errors or warnings.
+
+[Desktop project preview](review/epping-bark-lane-proof/projects-1440.png) · [Mobile project preview](review/epping-bark-lane-proof/projects-390.png) · [Quote section](review/epping-bark-lane-proof/quote-1440.png) · [Browser checks](review/epping-bark-lane-proof/qa.json)
+
 ## SEO, mobile speed and enquiry improvements for review
 
 The candidate on `codex/seo-and-enquiry-improvements` follows the live-site scan on 10 December 2026. It is based on the [published Epping and web development release](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/0eb97ba55bd31627fda0629ea90ae01ccdf899ad). The live scan checked all 46 canonical sitemap URLs and found no HTTP, canonical or indexability errors. The changes below address the content, load time and enquiry friction found in that scan.
