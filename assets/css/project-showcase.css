@@ -9,7 +9,3 @@
 }
 .case-preview-caption a:first-of-type { margin-inline-start: .5em; }
 .case-preview-caption a:hover { color: var(--accent); }
-.bark-lane-examples .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
-@media (max-width: 520px) {
-  .bark-lane-examples .project-grid { grid-template-columns: 1fr; }
-}

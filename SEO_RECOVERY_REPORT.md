@@ -1,5 +1,31 @@
 # Plot Perfect Studios SEO recovery, implementation and testing
 
+## Priority follow-up for deployment review
+
+The follow-up is staged on `codex/priority-seo-recovery` against production commit [`f0cdaa9`](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/f0cdaa9206bcfda19be9f529ba0a2d55441752d7). It is ready for review before production approval. The report below this section records the earlier portfolio release and the original recovery baseline.
+
+### Web development
+
+The title is now **Custom Web Development in Essex | Plot Perfect Studios**. The page explains what the studio delivers for a new website, a redesign or a booking and enquiry journey. It describes page structure, responsive development, migration checks and handover, then answers questions about quotes, timing, domains, bookings and ongoing care. Bark Lane Daycare, Bark Lane Grooming and F7 Coaching illustrate different customer journeys. The main actions open the existing contact and free homepage concept pages.
+
+### Web design in Epping
+
+The title is now **Web Design in Epping, Essex | Plot Perfect Studios**. The page addresses Epping small businesses directly, brings the Bark Lane Daycare example close to the top, explains what local customers need before enquiring, and answers questions about cost, the homepage concept, redesigns and local search. A contextual link takes readers to the detailed development service.
+
+### Supporting search signals
+
+The homepage title now leads with the studio brand and its main services. Its body makes the Epping design and development links explicit. The Essex page addresses county-wide website design and links to the Epping and development pages where each answers a more specific question. All four pages keep their existing URLs and self-canonicals. The revised development page has Service and BreadcrumbList structured data. The Epping page’s updated FAQs and existing markup use the same source text.
+
+In the 9 September to 8 December 2026 Web search report, the query “web design company in Epping” generated 144 impressions at average position 10.9 for the development page, 53 at 11.5 for the homepage, and 96 at 48.0 for the Epping page. For “web development Essex”, the development page had 217 impressions at 35.9 and the Essex design page had 161 at 47.0. Each of these page/query rows recorded zero clicks. The reports confirm that Google surfaced multiple destinations for the same searches and show where each page started before these edits.
+
+The historical £895 figure and delivery estimate were omitted because their current applicability is unverified. The candidate explains how a project is scoped and quoted. Retired 3D and FAQ URLs predate the October redesign and remain outside this service-page release.
+
+### Review and verification
+
+- [Desktop comparison](review/priority-seo/before-and-after.jpg) · [Mobile comparison](review/priority-seo/mobile-before-and-after.jpg)
+- [Full proposed web development page](review/priority-seo/web-development-after-1440.png) · [Full proposed Epping page](review/priority-seo/web-design-epping-after-1440.png)
+- The source and release audits passed with 50 pages, 46 indexable sitemap URLs, zero errors and zero warnings. The 52 local HTTP checks and 30 Chromium and Firefox checks passed. Browser widths of 1440, 768, 390 and 320 pixels covered desktop, tablet and narrow phones. Tests included static rendering, keyboard-operated FAQs, primary links, case-study navigation, canonical URLs and service schema. [Browser checks](review/priority-seo/browser-qa.json) · [Search Console query-by-page observations](review/priority-seo-query-pages.json)
+
 Review date 10 December 2026. Production source is [the 4 November privacy release](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/28437f86ed191fad42644dfe8dc90105b01643c5). The candidate is prepared for local review on `codex/seo-recovery-portfolio`.
 
 ## Executive summary
