@@ -5,4 +5,6 @@ exclude:
   - dist
   - assets/data
   - SEO_REPORT.md
+  - SEO_RECOVERY_REPORT.md
+  - SEO_BASELINE.md
   - REDESIGN.md
