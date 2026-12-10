@@ -70,11 +70,13 @@
     ];
     let active = 0, scheduled = false, manual = false;
     const buttons = [...document.querySelectorAll('[data-project]')];
+    const desktopSource = document.getElementById('desktop-preview-source');
     function show(index) {
       if (active === index) return;
       active = index;
       const [slug, name] = projects[index];
       const desktop = document.getElementById('desktop-preview'), mobile = document.getElementById('mobile-preview');
+      if (desktopSource) desktopSource.srcset = `/assets/images/projects/${slug}-showcase.webp`;
       desktop.src = `/assets/images/projects/${slug}-desktop.webp`;
       desktop.alt = `${name} website desktop preview`;
       mobile.src = `/assets/images/projects/${slug}-mobile.webp`;

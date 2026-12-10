@@ -1,5 +1,33 @@
 # Plot Perfect Studios SEO recovery, implementation and testing
 
+## SEO, mobile speed and enquiry improvements for review
+
+The candidate on `codex/seo-and-enquiry-improvements` follows the live-site scan on 10 December 2026. It is based on the [published Epping and web development release](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/0eb97ba55bd31627fda0629ea90ae01ccdf899ad). The live scan checked all 46 canonical sitemap URLs and found no HTTP, canonical or indexability errors. The changes below address the content, load time and enquiry friction found in that scan.
+
+### SEO service and guide links
+
+- The SEO page now explains what clients receive from a technical audit, local SEO work and service-page improvements. It includes example audit findings, the reporting process, common questions and a direct enquiry action. Its title and main heading describe the Epping and Essex offer, and the visible breadcrumbs match the structured data.
+- All 15 Insight articles now point from their body to a relevant service. The website cost and timeline guides link to development, the Essex guide links to county-wide design, and the search and speed guides point to the SEO service. Three legacy article links now go to the preferred directory URLs.
+- The Epping guide explains how a project is quoted. The old studio-specific £895 claim was removed because its current applicability is unverified.
+
+### Homepage loading and enquiry routes
+
+- The mobile homepage receives a 17 KB hero background instead of the 105 KB desktop file. A smaller preview serves the three interactive projects on mobile. The selected-work cards use the existing compact thumbnails and the shared logo is compressed losslessly from 197 KB to 89 KB.
+- Contact and Free Homepage Concept now put the direct email action near the top. Visitors can also prepare a draft and open it in their email app, or copy the entire draft into webmail. The pages retain the existing QR assets. Longer drafts use a copy-first handoff to avoid mail clients truncating the message.
+- Drafts can carry a short label for the referring service page when available. The label travels only if the visitor sends the email. The contact and concept pages had no visible analytics or browser-side submission backend in the live scan. Automatic tracking of completed enquiries requires a verified delivery service or analytics setup. The privacy notice describes the on-device draft and optional source label.
+
+### EmailJS confirmation templates
+
+- After the studio authorised access, the account was checked. The contact acknowledgement and free homepage confirmation were updated in EmailJS with the current studio logo, a layout that follows the site’s colours, a readable summary of submitted details and links to the studio and portfolio. The saved templates were reopened and checked in the desktop and mobile previews. The logo loaded from the production website and the existing merge fields were preserved.
+- Both templates have a different saved delivery address from the authorised `info@plotperfectstudios.co.uk` test mailbox. The test dialog sends using the saved recipient without an override. The existing routing was preserved and the test was held. The website candidate still prepares a draft and leaves sending to the visitor. Direct form delivery and enquiry conversion measurement remain unverified.
+
+### Review evidence
+
+- [SEO service preview](review/seo-enquiry-release/seo-1440.png) · [Mobile contact preview](review/seo-enquiry-release/contact-390.png) · [Mobile homepage preview](review/seo-enquiry-release/index-390.png)
+- [Live crawl](review/live-site-scan/crawl-analysis.json) · [Browser and mobile performance checks](review/seo-enquiry-release/qa.json) · [Packaged SEO audit](review/release-seo-audit.json)
+- The production candidate passed all 51 Chromium and Firefox checks across 320, 390, 768 and 1440 pixel widths, plus 52 HTTP checks. The packaged audit found no errors or warnings across 50 HTML pages, of which 46 are indexable. The mobile homepage’s median Largest Contentful Paint was 1.66 seconds, down from 2.39 seconds in three cold, throttled local runs per version. Field speed and ranking effects require observation after release.
+- Use the [Search Console baseline](SEO_BASELINE.md) for complete 28-day comparisons after the release. Monitor the SEO landing page and queries such as “SEO Epping”, alongside the Epping design and development pages. Keep enquiry counts separate from Google search clicks.
+
 ## Priority follow-up for deployment review
 
 The follow-up is staged on `codex/priority-seo-recovery` against production commit [`f0cdaa9`](https://github.com/PlotPerfect/PlotPerfectStudios.co.uk_backup/commit/f0cdaa9206bcfda19be9f529ba0a2d55441752d7). It is ready for review before production approval. The report below this section records the earlier portfolio release and the original recovery baseline.

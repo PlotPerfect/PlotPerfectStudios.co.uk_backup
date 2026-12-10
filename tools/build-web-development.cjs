@@ -38,7 +38,7 @@ module.exports = ({ page, origin, button, arrow, cta, projects, projectCard, ser
     </div></section>
     <section class="section"><div class="wrap">
       <div class="section-head"><h2>What can we build for you?</h2></div>
-      <div class="local-scenario-grid development-scenarios">${cards(builds)}</div>
+      <div class="local-scenario-grid local-scenario-grid--plain">${cards(builds)}</div>
     </div></section>
     <section class="section"><div class="wrap studio-split">
       <div>
@@ -54,7 +54,7 @@ module.exports = ({ page, origin, button, arrow, cta, projects, projectCard, ser
     </div></section>
     <section class="section"><div class="wrap">
       <div class="section-head"><h2>How the project works</h2></div>
-      <div class="local-scenario-grid development-scenarios">${cards(steps)}</div>
+      <div class="local-scenario-grid local-scenario-grid--plain">${cards(steps)}</div>
       <div class="actions">${button('Talk through your brief', '/contact.html')}</div>
     </div></section>
     <section class="section"><div class="wrap">
